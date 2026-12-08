@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 430" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">春 Haru — 招财小馆的女荷官</title>
+  <desc id="desc">一位成年的日系动漫女荷官，留着栗紫色长发，戴樱花发饰，身穿白衬衣、绿色马甲和酒红色领结，微笑着拿着扑克牌。</desc>
+  <defs>
+    <linearGradient id="hair" x1="151" y1="40" x2="220" y2="352" gradientUnits="userSpaceOnUse"><stop stop-color="#605269"/><stop offset="1" stop-color="#383947"/></linearGradient>
+    <linearGradient id="skin" x1="177" y1="111" x2="189" y2="232" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0dd"/><stop offset="1" stop-color="#efc5b7"/></linearGradient>
+    <linearGradient id="vest" x1="146" y1="249" x2="240" y2="425" gradientUnits="userSpaceOnUse"><stop stop-color="#608274"/><stop offset="1" stop-color="#365d50"/></linearGradient>
+    <linearGradient id="iris" x1="145" y1="153" x2="145" y2="181" gradientUnits="userSpaceOnUse"><stop stop-color="#456e67"/><stop offset="1" stop-color="#a7bfa1"/></linearGradient>
+    <radialGradient id="cheek"><stop stop-color="#e5a49b" stop-opacity=".56"/><stop offset="1" stop-color="#e5a49b" stop-opacity="0"/></radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <style>
+    .hair-sway{transform-origin:190px 140px;animation:sway 6s ease-in-out infinite}
+    .eyes{transform-origin:190px 163px;animation:blink 6.3s infinite}
+    .greeting{transform-origin:285px 305px;animation:greet 7s ease-in-out infinite}
+    .ribbon{transform-origin:190px 259px;animation:ribbon 5s ease-in-out infinite}
+    @keyframes sway{0%,100%{transform:rotate(-.8deg)}50%{transform:rotate(.8deg)}}
+    @keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.06)}}
+    @keyframes greet{0%,66%,100%{transform:rotate(0deg)}74%{transform:rotate(5deg)}82%{transform:rotate(-3deg)}90%{transform:rotate(4deg)}}
+    @keyframes ribbon{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1.5deg)}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <ellipse cx="191" cy="412" rx="121" ry="9" fill="#45644c" opacity=".12" filter="url(#shadow)"/>
+  <g opacity=".7" fill="#d7b3ac"><path d="M50 132c-14-5-16-17-8-20 8-2 10 8 8 20Z"/><path d="M322 199c13-4 20 4 15 10-5 6-12-1-15-10Z"/><path d="M300 68c3-11 13-12 15-5 1 6-7 7-15 5Z"/></g>
+  <g class="hair-sway" stroke="#45414c" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M108 136C81 208 104 281 80 364c32-11 41-47 39-85-4 63 1 97 35 119-7-36-4-75 11-111l59-6c18 41 20 92 7 121 40-17 46-69 37-119 6 38 11 65 39 79-18-49-6-108-20-161l-14-83Z" fill="url(#hair)"/>
+    <path d="M114 213c-14 51 5 94-18 137m163-143c18 48-3 84 29 139M135 251c-12 43-10 76 8 111m102-106c15 45 7 78-2 106" stroke="#94819a" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M160 204v37l-17 16 44 46 46-47-18-15v-38Z" fill="url(#skin)" stroke="#a67b76" stroke-width="1.8"/>
+  <path d="M160 212c14 20 38 23 55 0v15c-18 17-38 17-55-2Z" fill="#c58e83" opacity=".19"/>
+  <path d="M142 243c-31 7-48 16-59 39l-33 89c13 14 32 20 49 15l28-58-8 77c39 18 101 18 139 0l-6-79 29 63c18 4 34-3 43-19l-35-91c-8-18-27-30-55-36l-43 33Z" fill="#fbf4e7" stroke="#777a72" stroke-width="2" stroke-linejoin="round"/>
+  <path d="m134 248 24-9 31 38 31-38 24 10-3 164c-34 13-69 13-101-1Z" fill="url(#vest)" stroke="#3d5d51" stroke-width="2"/>
+  <path d="m158 239 31 38-29 22-15-42Zm62 0-31 38 29 22 16-42Z" fill="#fffaf0" stroke="#d5c8b7" stroke-width="1.6"/>
+  <path d="m130 267 16 30-5 101m108-131-17 30 9 101" stroke="#2d5548" stroke-width="2" opacity=".6"/>
+  <path d="M190 284v125" stroke="#c0c4a0" stroke-opacity=".45" stroke-width="1.5"/>
+  <circle cx="191" cy="322" r="3.2" fill="#dcc99a"/><circle cx="191" cy="353" r="3.2" fill="#dcc99a"/><circle cx="191" cy="384" r="3.2" fill="#dcc99a"/>
+  <path d="m210 345 27-4 1 18-25 4Z" fill="#729083" stroke="#35584c" stroke-width="1.4"/>
+  <path d="m215 351 16-3" stroke="#c8caa9" stroke-width="1.4" stroke-linecap="round"/>
+  <g class="ribbon" stroke="#895957" stroke-width="1.6" stroke-linejoin="round"><path d="m185 272-23-15c-6 7-7 18-4 27l27-6m12-6 23-15c6 7 7 18 4 27l-27-6" fill="#b67575"/><path d="m184 278-9 31 14-5 5-25m3-1 12 29 5-13 9 2-22-20" fill="#a9676d"/><rect x="184" y="268" width="15" height="14" rx="4" fill="#c18b85"/></g>
+  <path d="M112 365c5-15 19-30 34-35 10-4 16-2 15 3-1 4-11 7-15 11 10-3 20-5 24-2 4 4-1 8-10 12 12-1 19 1 18 5-2 5-15 10-26 13l-19 10Z" fill="url(#skin)" stroke="#a67b76" stroke-width="1.6" stroke-linejoin="round"/>
+  <g transform="translate(102 312) rotate(-14)">
+    <rect x="0" y="0" width="38" height="55" rx="4" fill="#fffcf2" stroke="#aaa997" stroke-width="1.2" transform="rotate(-17 19 55)"/>
+    <rect x="9" y="0" width="38" height="55" rx="4" fill="#fffcf2" stroke="#aaa997" stroke-width="1.2"/>
+    <rect x="18" y="3" width="38" height="55" rx="4" fill="#fffcf2" stroke="#aaa997" stroke-width="1.2" transform="rotate(17 37 55)"/>
+    <text x="21" y="19" font-family="Georgia,serif" font-size="13" fill="#a86861">A</text><path d="M37 27c-7-8-12 2 0 11 12-9 7-19 0-11Z" fill="#b6766b"/>
+  </g>
+  <path d="m93 359 28 16-10 22c-13 0-24-4-34-13Z" fill="#f7f0df" stroke="#8b8e80" stroke-width="1.6"/><circle cx="107" cy="384" r="2.7" fill="#c4af76"/>
+  <g class="greeting" stroke-linejoin="round">
+    <path d="m276 295-4-21c-2-8-1-16 3-17 5-1 5 8 8 15l-3-41c0-9 7-10 8-1l4 30 1-39c1-8 8-7 8 1l1 37 5-31c2-8 9-6 8 2l-3 33 7-22c3-8 9-4 7 3l-7 34c-2 14-9 28-19 35l-2 22-26-3Z" fill="url(#skin)" stroke="#a67b76" stroke-width="1.7"/>
+    <path d="m284 277 9-5 12 4m-11 8 5 14" stroke="#d2a497" stroke-width="1.3" stroke-linecap="round"/>
+    <path d="m267 306 37 7 3 25-38-6Z" fill="#fff8e9" stroke="#8b8e80" stroke-width="1.8"/><circle cx="294" cy="323" r="2.7" fill="#c4af76"/>
+  </g>
+  <path d="M117 139c-13-6-17 6-13 20 3 13 9 17 17 16m145-36c13-6 17 6 13 20-3 13-9 17-17 16" fill="#f2c9b7" stroke="#a67b76" stroke-width="1.8"/>
+  <path d="M117 114c0-49 144-50 148 0l-5 59c-2 29-39 59-67 62-27-2-64-30-68-56Z" fill="url(#skin)" stroke="#8c6e6c" stroke-width="2"/>
+  <ellipse cx="135" cy="188" rx="23" ry="14" fill="url(#cheek)"/><ellipse cx="245" cy="188" rx="23" ry="14" fill="url(#cheek)"/>
+  <path d="m188 177-4 13 8 1" stroke="#ca9c91" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M175 207q16 12 31-2" fill="#dba69d" stroke="#b87876" stroke-width="1.4" stroke-linecap="round"/><path d="M181 208q10 3 19-1" stroke="#fff2df" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M130 139q13-7 28-2m61-1q15-7 27 1" stroke="#706072" stroke-width="2" stroke-linecap="round"/>
+  <g class="eyes">
+    <path d="M126 157q15-17 35 0l-3 17q-15 10-29-2Z" fill="#fff9ed"/>
+    <ellipse cx="146" cy="164" rx="12" ry="17" fill="url(#iris)"/><ellipse cx="146" cy="162" rx="5" ry="12" fill="#354f50"/>
+    <path d="M126 156q17-18 35 1m-35-1-5-5m8 2-3-7" stroke="#4b424d" stroke-width="3.3" stroke-linecap="round"/>
+    <path d="M130 177q13 5 26-1" stroke="#a07978" stroke-width="1.2" stroke-linecap="round"/>
+    <ellipse cx="141" cy="157" rx="4.3" ry="5.6" fill="#fffcf4"/><circle cx="152" cy="169" r="2.5" fill="#fff8e9"/>
+    <path d="M218 157q15-17 35 0l-3 17q-15 10-29-2Z" fill="#fff9ed"/>
+    <ellipse cx="234" cy="164" rx="12" ry="17" fill="url(#iris)"/><ellipse cx="234" cy="162" rx="5" ry="12" fill="#354f50"/>
+    <path d="M218 157q17-18 35-1m0 0 5-5m-8 2 3-7" stroke="#4b424d" stroke-width="3.3" stroke-linecap="round"/>
+    <path d="M222 177q13 5 26-1" stroke="#a07978" stroke-width="1.2" stroke-linecap="round"/>
+    <ellipse cx="229" cy="157" rx="4.3" ry="5.6" fill="#fffcf4"/><circle cx="240" cy="169" r="2.5" fill="#fff8e9"/>
+  </g>
+  <g stroke="#45414c" stroke-width="2" stroke-linejoin="round">
+    <path d="M111 162C84 117 99 56 137 44c39-30 103-9 127 27 26 38 16 70-3 99l-2-66c-17 11-42 12-58-2 3 14 12 29 26 38-33-6-60-23-69-47-6 29-16 45-34 59l2-39Z" fill="url(#hair)"/>
+    <path d="M159 70c0 32 11 52 32 65m-52-63c-3 30-11 44-24 60m62-68c13 29 37 43 63 42m-40-44c20 23 41 29 59 27" stroke="#a28aa5" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+    <path d="M115 118c-12 38-14 63-4 86l13-31m141-62c10 30 15 60 3 88l-10-24" fill="#54495f"/>
+  </g>
+  <path d="M115 180v21m150-22v21" stroke="#c0a56b" stroke-width="2"/><path d="m115 197 5 8-5 9-5-9Zm150 0 5 8-5 9-5-9Z" fill="#d9bc7e" stroke="#b0925e" stroke-width="1.1"/>
+  <g transform="translate(259 103) rotate(20)"><path d="M0 0c-24-5-18-22-9-18C-4-31 8-24 7-13c17-8 22 6 8 13 14 12 2 23-7 11C2 29-13 20-7 9c-19 1-17-14 7-9Z" fill="#ecc2be" stroke="#b98c95" stroke-width="1.2"/><circle cx="3" cy="1" r="4" fill="#d5b877"/><path d="m9 15 17 18M12 10l22 9" stroke="#c3aa75" stroke-width="1.5"/><circle cx="28" cy="35" r="3" fill="#e2c797"/><circle cx="36" cy="20" r="2.5" fill="#e2c797"/></g>
+  <path d="M56 401q132 34 268-1" stroke="#e4ded0" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+</svg>

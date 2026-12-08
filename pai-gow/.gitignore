@@ -1,0 +1,8 @@
+dist/
+.firebase/
+output/
+firebase-debug*.log
+firepit-log.txt
+.env
+.env.*
+!.env.example
